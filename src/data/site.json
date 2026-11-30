@@ -1,0 +1,51 @@
+{
+ "contact": {
+  "address": "Sầm Sơn, Thanh Hóa",
+  "phone": "0859571638",
+  "phoneDisplay": "0859.571.638",
+  "email": "nad.duyna@gmail.com",
+  "rating": "4.7 (139 đánh giá)"
+ },
+ "navigation": [
+  {
+   "label": "Trang chủ",
+   "href": "/"
+  },
+  {
+   "label": "Phòng lưu trú",
+   "href": "/phong-luu-tru/"
+  },
+  {
+   "label": "Hội nghị & Tiệc cưới",
+   "href": "/hoi-nghi-tiec-cuoi/"
+  },
+  {
+   "label": "Cinema",
+   "href": "/cinema/"
+  },
+  {
+   "label": "Tiện ích",
+   "href": "/tien-ich/"
+  },
+  {
+   "label": "Danh lam thắng cảnh",
+   "href": "/danh-lam-thang-canh/"
+  },
+  {
+   "label": "Dịch vụ đưa đón",
+   "href": "/dich-vu-dua-don/"
+  },
+  {
+   "label": "Tin tức",
+   "href": "/tin-tuc/"
+  },
+  {
+   "label": "Đánh giá",
+   "href": "/danh-gia/"
+  },
+  {
+   "label": "Liên hệ",
+   "href": "/lien-he/"
+  }
+ ]
+}
