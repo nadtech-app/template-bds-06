@@ -1,0 +1,17 @@
+/* Generated: carries theme svg sizing/colour over to Font Awesome <i> icons. */
+.hbe-header_popover-globe i[class*="fa-"]{font-size:24px!important;line-height:1}
+@media (min-width:1080px){.hbe-header_popover-globe i[class*="fa-"]{font-size:20px!important;line-height:1}}
+[class*=QuickbookCanvas-module__modalCloseBtn] i[class*="fa-"]{font-size:32px;color:var(--quickbook-close-button-color,#2a2b2f);line-height:1}
+.fancybox-share__button i[class*="fa-"]{font-size:25px;line-height:1}
+.swiper-arrow i[class*="fa-"]{font-size:32px;line-height:1}
+.bar-item .cont-wrap .separator i[class*="fa-"]{font-size:48px;line-height:1}
+#site-menu .header-contact > .flex-box a i[class*="fa-"]{font-size:24px;line-height:1}
+@media only screen and (max-width: 991px){.load_home_page i[class*="fa-"]{font-size:320px;line-height:1}}
+@media only screen and (max-width: 767px){.load_home_page i[class*="fa-"]{font-size:240px;line-height:1}}
+@media only screen and (max-width: 767px){.swiper-arrow i[class*="fa-"]{font-size:24px;line-height:1}}
+a.view_gallery i[class*="fa-"]{font-size:1.2rem;line-height:1}
+a.see_conditions i[class*="fa-"]{font-size:1.2rem;line-height:1}
+.button_close i[class*="fa-"]{color:#194D70;line-height:1}
+.close-icon .cursor-pointer i[class*="fa-"]{font-size:1rem;line-height:1}
+@media (max-width: 767px) {.button_close i[class*="fa-"]{font-size:2rem;line-height:1}}
+@media (max-width: 767px) {.field-button i[class*="fa-"]{font-size:1rem;line-height:1}}

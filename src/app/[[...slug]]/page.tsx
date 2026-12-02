@@ -1,3 +1,4 @@
+import Script from "next/script";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { notFound } from "next/navigation";
@@ -29,6 +30,7 @@ export default async function Page({ params }: Props) {
         <script src="/demo-form.js" async />
       <style dangerouslySetInnerHTML={{ __html: p.inlineCss }} />
       <div style={{ display: "contents" }} dangerouslySetInnerHTML={{ __html: p.html }} />
+      <Script src="/gsap-fx.js" strategy="afterInteractive" />
     </body>
   );
 }
